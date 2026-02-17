@@ -1,0 +1,52 @@
+.container {
+  padding: 40px;
+}
+
+/* DESKTOP */
+.content {
+  display: flex;
+  gap: 40px;
+}
+
+.grid {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+/* TABLET */
+@media (max-width: 1024px) {
+  .content {
+    flex-direction: column;
+  }
+
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .filters {
+    display: none;
+  }
+}
+.filterBtn {
+  display: none;
+  padding: 10px 20px;
+  border: 1px solid black;
+  background: white;
+  margin-bottom: 20px;
+}
+
+/* Show only on mobile */
+@media (max-width: 600px) {
+  .filterBtn {
+    display: block;
+  }
+}
